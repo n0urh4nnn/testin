@@ -1,0 +1,143 @@
+def process_data(data):
+    # Duplicate function - same as below
+    def process_data(data):
+        return data * 2
+    
+    # This function has duplicates
+    def calculate_sum(numbers):
+        total = 0
+        for num in numbers:
+            total += num
+        return total
+    
+    # Duplicate function - same logic as above
+    def calculate_sum(numbers):
+        result = 0
+        for number in numbers:
+            result += number
+        return result
+    
+    # Function with unused variable
+    def unused_variable_example():
+        x = 10  # Unused variable
+        y = 20
+        return y
+    
+    # Duplicate logic
+    numbers = [1, 2, 3, 4, 5]
+    sum1 = 0
+    for num in numbers:
+        sum1 += num
+    
+    # More duplicate logic
+    numbers2 = [1, 2, 3, 4, 5]
+    sum2 = 0
+    for n in numbers2:
+        sum2 += n
+    
+    # Unused variable
+    unused_var = 100
+    
+    # Long function that could be simplified
+    def complicated_calculation(a, b, c, d, e, f, g, h, i, j):
+        temp1 = a + b
+        temp2 = temp1 * c
+        temp3 = temp2 - d
+        temp4 = temp3 / e
+        temp5 = temp4 + f
+        temp6 = temp5 * g
+        temp7 = temp6 - h
+        temp8 = temp7 / i
+        temp9 = temp8 + j
+        return temp9
+    
+    # Dead code that never gets called
+    def dead_code_function():
+        print("This never gets called")
+        return 42
+    
+    # Inefficient code
+    def find_duplicates(items):
+        duplicates = []
+        for i in range(len(items)):
+            for j in range(len(items)):
+                if i != j and items[i] == items[j]:
+                    duplicates.append(items[i])
+        return duplicates
+    
+    # Another duplicate
+    def find_duplicates(items):
+        seen = set()
+        duplicates = set()
+        for item in items:
+            if item in seen:
+                duplicates.add(item)
+            else:
+                seen.add(item)
+        return list(duplicates)
+    
+    return data
+
+# More duplicates down here
+class DataProcessor:
+    def __init__(self):
+        self.data = []
+    
+    def add_data(self, item):
+        self.data.append(item)
+    
+    def add_data(self, item):  # Duplicate method name
+        self.data.insert(0, item)
+    
+    def calculate_average(self):
+        if len(self.data) == 0:
+            return 0
+        total = 0
+        for num in self.data:
+            total += num
+        return total / len(self.data)
+    
+    def calculate_average(self):  # Duplicate method
+        return sum(self.data) / len(self.data) if self.data else 0
+
+# Global scope duplicates
+data_list = [1, 2, 3, 4, 5, 1, 2, 3]
+data_list2 = [1, 2, 3, 4, 5, 1, 2, 3]  # Duplicate list
+
+# More code repetition
+def print_hello():
+    print("Hello")
+    print("Hello")  # Duplicate print
+    print("Hello")  # Another duplicate
+
+# Complex function with multiple issues
+def messy_function(x, y, z):
+    # Unused parameters
+    a = x + y
+    
+    # Nested loops that could be optimized
+    result = []
+    for i in range(10):
+        for j in range(10):
+            for k in range(10):
+                if i + j + k > 15:
+                    result.append((i, j, k))
+    
+    # Duplicate condition checks
+    if x > 0:
+        print("Positive")
+    elif x < 0:
+        print("Negative")
+    elif x == 0:
+        print("Zero")
+    
+    if x > 0:  # Duplicate condition
+        print("Positive")
+    
+    return result
+
+# Test the code
+if __name__ == "__main__":
+    processor = DataProcessor()
+    print(process_data([1, 2, 3]))
+    print_hello()
